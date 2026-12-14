@@ -62,6 +62,15 @@ Para gerar as figuras, instale `python -m pip install -e '.[experiments]'` e
 execute o segundo comando. Instruções e detalhes estão em
 [`experiments/README.md`](experiments/README.md).
 
+### Análises da versão final do artigo
+
+A pasta [`analysis/`](analysis/README.md) contém os scripts e resultados da
+versão final do artigo, incluindo 100 sessões de aprendizado ativo, a análise
+de vizinhanças das representações BYOL e a comparação de rankings GP e SVM.
+Os experimentos numéricos reutilizam os artefatos da reprodução e são
+executados em CPU. Consulte as instruções e a identificação dos arquivos
+utilizados em [`analysis/README.md`](analysis/README.md).
+
 ### Reprodução completa
 
 O experimento completo pode ser executado a partir do catálogo e dos recortes
