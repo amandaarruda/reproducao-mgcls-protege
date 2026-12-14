@@ -20,7 +20,7 @@ Este caminho não treina o BYOL e não exige GPU nem download de imagens. Ele
 confere os resultados fornecidos, recalcula as métricas e repete a etapa do
 Protege a partir das características PCA já salvas.
 
-É necessário Python 3.10 ou mais recente:
+Para o pacote de reprodução, utilize Python 3.10 a 3.12:
 
 ```bash
 python3 -m venv .venv
@@ -64,12 +64,25 @@ execute o segundo comando. Instruções e detalhes estão em
 
 ### Análises da versão final do artigo
 
-A pasta [`analysis/`](analysis/README.md) contém os scripts e resultados da
-versão final do artigo, incluindo 100 sessões de aprendizado ativo, a análise
-de vizinhanças das representações BYOL e a comparação de rankings GP e SVM.
-Os experimentos numéricos reutilizam os artefatos da reprodução e são
-executados em CPU. Consulte as instruções e a identificação dos arquivos
-utilizados em [`analysis/README.md`](analysis/README.md).
+A pasta [`analysis/`](analysis/README.md) contém os resultados publicados e os
+scripts da versão final revisada. As análises incluem as 100 sessões de
+aprendizado ativo, os testes de vizinhança e bootstrap, a sensibilidade do GP
+e a seleção da dimensão da SVM pela validação cruzada. O ambiente de análise
+CPU é independente do pacote original de treinamento e aceita Python 3.13.
+
+```bash
+python -m venv .venv-analysis
+source .venv-analysis/bin/activate
+python -m pip install -r analysis/requirements-cpu.txt
+python analysis/experimentos_finais.py --repo . --out runs/politicas
+python analysis/representacao_local.py --repo . --out runs/representacao
+python analysis/revisao_sensibilidade.py --repo . --out runs/revisao
+python analysis/figuras_revisao.py --repo . --paper . --out runs/figuras
+```
+
+Os diretórios de saída devem ser novos, preservando os CSVs publicados. Os
+recortes selecionados em `assets/gallery/` permitem reproduzir a figura
+qualitativa. Consulte [`analysis/README.md`](analysis/README.md) para detalhes.
 
 ### Reprodução completa
 
@@ -117,6 +130,9 @@ pytest -q
 ```text
 mgcls_protege/        reprodução completa, replay do Protege e validações
 experiments/          análises complementares e geração de figuras
+analysis/             scripts e resultados da versão final revisada
+figures/              figuras geradas para o artigo
+assets/gallery/       recortes selecionados e manifesto da galeria
 results/final/        resultados compactos da reprodução principal
 results/replay/       estado salvo após cada rodada de aprendizado ativo
 results/additional/   tabelas e rankings das análises complementares
@@ -140,8 +156,9 @@ em [`docs/RESULTADOS.md`](docs/RESULTADOS.md).
 ## Dados
 
 O catálogo, os rótulos e os recortes de imagem foram publicados pelos autores
-do estudo original. Eles não são redistribuídos aqui, além das tabelas
-compactas necessárias para verificar o resultado apresentado. Os dados de
+do estudo original. O conjunto integral de imagens não é redistribuído aqui. O pacote inclui tabelas
+compactas e recortes selecionados em `assets/gallery/` para reproduzir a figura
+qualitativa, com atribuição aos autores originais. Os dados de
 origem e seus termos de uso estão no
 [repositório original](https://github.com/MichelleLochner/mgcls.protege).
 

@@ -47,5 +47,48 @@
     "additional/ranking_replay_pca30_epsilon3.csv": "0866b97a4681db2237e42e6ff282f09e9778ae1af7757c5fad987fd68c1a3193",
     "additional/ranking_svm_pca20.csv": "e77abe61cf04e23eed293881610c1c49e8d856bfc0e5feda73417055430fcfa0",
     "additional/ranking_svm_pca30.csv": "bf6c03c8c74f9d3594bfd839749c6c149538cf591363d0614997aaaa20a6f66f"
+  },
+  "revisao_parecer": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "bootstrap_repeticoes": 2000,
+    "semente_bootstrap": 42,
+    "gp_restarts": [
+      0,
+      5
+    ],
+    "svm_dimensao_cv": 30,
+    "inputs_adicionais": {
+      "additional/svm_grid_pca20.csv": "1bb71d01f52724e9504db6cac78a97d9852030058927a61d822c3f162f5e3af7",
+      "additional/svm_grid_pca30.csv": "d5b8d8981ee621332c9d7146dfda4ddb5996fcef47d24de7978593e50a01bc08",
+      "final/byol_loss.csv": "6402ea1592fdf38d12a6a35b6bdbe065774e424cc654a65aff60b02293a9d6d4"
+    },
+    "outputs": {
+      "jaccard.csv": "13a1d608b1c552a940b5ee4c8da61f223e41edff882a1c345466a35d1b024c85",
+      "uniao.csv": "e9eae2b413f8fcedbf1b0c936e0b3d397ed8186292cc5f4cd9119c3dad5dfc66",
+      "recuperacao_sessao.csv": "f5c24a07bdca258ba9a4cf4917169703a13ade1e8ba5cbca5e75df992e8ffbc6",
+      "politicas_repeticoes.csv": "37c0c7e7479faa385c3e9e4a853b5cda1ae6fc829fe5b7ef78d11ebca554a0ec",
+      "curvas_draft3.csv": "aef60a5bd40ecb3216a5d4ee5aa8f291e57b614bfeae9ff21470d54561a68696",
+      "fusao_ndcg.csv": "ba7a60e13f1d0471e892d2e6ffcbedf4cbeab7671fc4df0789ed459fdba56e97",
+      "politicas_resumo.csv": "f07eaa155fa15e7adf56d060096ba68b48073171824fca67f0ce66bfd9894173",
+      "auc_estratos.csv": "594033e9013a7db4b62b103d3635512f348860d275cc10e1c7bd511b6411aba3",
+      "selecao_svm_cv.csv": "983faa1cbe781d5c9ec397fd71bdc05c7222401b67a71aabc422240249a2c332",
+      "controle_replay.csv": "571babfca1088735148b74f5b1611fcd96936bd4d08ccfc39e4ca9e8263bc850",
+      "bootstrap_uniao.csv": "37209a569de209294dd52dc3d9dd2504c93b3994b66e9174a777bfb7de56ac61",
+      "gp_tamanho.csv": "412826ec220da928bd42923751c175e3ef04b60cc06ff8d07c63a0d890e9a608",
+      "composicao_top100.csv": "2b38c66fe2b683975f955a899f6ff4c989cc8cd2e2de1b569fc6d72a9836fe41",
+      "vizinhos.csv": "01051fc4afba90f5b551413983da1b35cd9817ce12fa1b183db02cb8af68a8c9",
+      "metricas_parecer.csv": "df968e486a0abc94a67d8da4de8ec26a4a5a6129ad6432b9efac8e7b257cd371",
+      "tamanhos_catalogo_original.csv": "c6deb25c6f352cdc5e9834c261a85c952e818d48ea98f2496d4f9875fe74c6cc",
+      "bootstrap_rankings.csv": "ad14bc3f9c5f9356af706fef38cd8691de8234297dec0a40d1b1db81597bdf53",
+      "bootstrap_auc_estratos.csv": "804913b7080bc0ad85623dd1beac4e8322b678661bfd924f6a6e7ccb10821872",
+      "vizinhos_exemplo.csv": "d2d3a2f60efb363a59b330e704a85e5d2dc6a5f3b60a21c356a3eb1aa5caa90a",
+      "sensibilidade_gp.csv": "01cc74629f2985b17eb52f0b0720fdd9680a21e2d7b2cf05397f727b641de76e",
+      "fusao_svm_dimensoes.csv": "af4c6fbd81a5533bf439d9ad3c76678220f84d30dfcedaeb08e19e63af85115c",
+      "metricas_draft3.csv": "f25840806df265eb30c8ebc99bdc9f6eb26e9d9f97118da17a2180ac40292778"
+    }
   }
 }

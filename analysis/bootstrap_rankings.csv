@@ -1,0 +1,6 @@
+comparacao,K,delta_observado,delta_p025,delta_p975
+GP30 vs tamanho,100,1,-6.0,6.0
+GP30 vs GP20,100,1,-1.0,3.0
+SVM20 vs GP30,100,2,-4.0,10.0
+Media GP30 SVM20 vs SVM20,200,5,0.0,10.0
+SVM30 vs GP30,100,-2,-9.0,6.0
